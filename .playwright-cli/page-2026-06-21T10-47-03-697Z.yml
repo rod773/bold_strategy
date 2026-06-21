@@ -1,0 +1,48 @@
+- generic [active] [ref=e1]:
+  - generic "Reproductor de vídeo de YouTube" [ref=e5]:
+    - button "Botón de reproducción" [ref=e9] [cursor=pointer]:
+      - img
+    - button "Marca de agua del canal" [ref=e12] [cursor=pointer]:
+      - img "Marca de agua del canal" [ref=e13]
+    - generic [ref=e14]:
+      - generic [ref=e15] [cursor=pointer]:
+        - slider "Control deslizante" [ref=e16]
+        - generic:
+          - generic:
+            - generic:
+              - slider "Haz clic o desplázate por el panel para hacer búsquedas precisas."
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - button "Pausa (k)" [ref=e27] [cursor=pointer]:
+            - img
+          - generic [ref=e28]:
+            - button "Silenciar (m)" [ref=e30] [cursor=pointer]:
+              - img
+            - slider "Volumen"
+          - button "0 Minutos 0 Segundos de 42 Minutos 39 Segundos" [ref=e34] [cursor=pointer]: 0:00 / 42:39
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - button "Subtítulos no disponibles" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]:
+                - img
+            - button "Configuración" [ref=e39] [cursor=pointer]:
+              - img
+          - generic [ref=e40]:
+            - button "Modo Cine (t)" [ref=e41] [cursor=pointer]:
+              - img
+            - button "Pantalla completa (f)" [ref=e42] [cursor=pointer]:
+              - img
+  - banner [ref=e66]:
+    - generic [ref=e68]:
+      - generic [ref=e69]:
+        - button "Guía" [ref=e71] [cursor=pointer]
+        - generic [ref=e73]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e75]:
+        - generic [ref=e76]:
+          - combobox [expanded] [ref=e79]
+          - button "Search" [ref=e80] [cursor=pointer]
